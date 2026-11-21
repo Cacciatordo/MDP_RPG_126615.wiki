@@ -25,13 +25,3 @@ L'obiettivo principale è fornire un piccolo RPG con interfaccia grafica, realiz
 ./gradlew build
 ./gradlew run
 ```
-
-## Indice del Wiki
-
-| Pagina | Contenuto |
-|---|---|
-| [Architettura](Architettura) | Responsabilità, MVC, design pattern, SOLID, classi e interfacce, estendibilità, limiti |
-| [Sistema delle entità](Sistema-delle-Entita) | Eroe, nemici, boss, statistiche e progressione |
-| [Meccaniche di gioco](Meccaniche-di-Gioco) | Corridoio, battaglia, carte, casse, fontane, sconfitta e generazione della torre |
-| [Dati e persistenza](Dati-e-Persistenza) | Organizzazione dei dati e salvataggio su file JSON |
-| [Uso dell'AI](Uso-dell-AI) | Dichiarazione dettagliata dell'uso di strumenti di AI |
