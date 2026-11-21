@@ -42,4 +42,4 @@ Ogni piano mostra un livello consigliato, `round(0,55·p + 0,3·√p + 0,2)` (mi
 - **Vittoria**: si vince battendo il boss finale all'ultimo piano.
 
 ## Salvataggio
-Si può salvare solo dal corridoio, non durante una battaglia. Dettagli nella pagina Dati e Persistenza.
+Si può salvare solo dal corridoio, non durante una battaglia.
