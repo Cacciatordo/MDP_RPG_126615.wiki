@@ -1,6 +1,6 @@
 # Wiki di Emberfall
 
-Emberfall è un videogioco di tipo **RPG a turni** in Java. Si scala una torre piano dopo piano, affrontando mostri e boss con un mazzo di carte, aprendo casse e curandosi alle fontane di lava. La torre è generata proceduralmente a partire da un seed e la partita si può salvare e riprendere.
+Emberfall è un videogioco di tipo **RPG a turni** in Java. Si scala una torre piano dopo piano, affrontando mostri e boss con un mazzo di carte, aprendo casse e curandosi alle fontane. La torre è generata proceduralmente a partire da un seed e la partita si può salvare e riprendere.
 
 ## Obiettivi del progetto
 
